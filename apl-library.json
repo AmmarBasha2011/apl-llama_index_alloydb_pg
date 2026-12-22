@@ -1,0 +1,20 @@
+{
+  "name": "llama_index_alloydb_pg",
+  "package": "llama-index-alloydb-pg",
+  "version": "1.0.0",
+  "title": "مكتبة llama_index_alloydb_pg للغة APL",
+  "description": "مكتبة llama_index_alloydb_pg للغة APL. كلمات عربية للغة APL تلف حزمة llama_index_alloydb_pg.",
+  "entry": "llama_index_alloydb_pg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llama-index-alloydb-pg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llama_index_alloydb_pg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_alloydb_pg"
+}
