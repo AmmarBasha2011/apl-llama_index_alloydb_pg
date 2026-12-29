@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة llama_index_alloydb_pg للغة APL
 
 مكتبة llama_index_alloydb_pg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llama_index_alloydb_pg`.
